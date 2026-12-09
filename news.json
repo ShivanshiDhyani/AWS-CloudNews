@@ -1,6 +1,104 @@
 {
-  "lastUpdated": "2026-12-08T09:09:38.333Z",
+  "lastUpdated": "2026-12-09T08:45:19.617Z",
   "items": [
+    {
+      "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T23:30:00.000Z",
+      "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19c and 26ai. We recommend upgrading to the October 2026 RU as it includes 14 new security patches for Oracle database products. The SPB includes additional database patches recommended by Oracle for specific use cases, such as Oracle Spatial, Oracle Data Pump, and Oracle GoldenGate.\n \nThis release also includes the updated Oracle time zone file (DST version 47), which reflects the move to permanent UTC offsets in Manitoba and the Northwest Territories in Canada (effective November 1, 2026). If you store timestamps that include time zone information for these areas, the updated time zone file keeps that data aligned with the new rules.\n \nYou can apply the October 2026 RU from the Amazon RDS Management Console, or by using the AWS SDK or CLI. To automatically apply updates to your database instance during your maintenance window, enable Automatic Minor Version Upgrade.\n \nYou can apply the SPB for new database instances, or upgrade existing instances to it by selecting the \"Supplemental Patch Bundle Engine Versions\" checkbox in the AWS Console. You can also use AWS Organizations upgrade rollout policy to stagger automatic minor version upgrades for your Amazon RDS database instances. This feature allows you to automatically apply updates to non-production environments, validate the updates, and then automatically apply the same update to production environments. For details on each engine version, see the Amazon RDS for Oracle Release Notes."
+    },
+    {
+      "title": "Account Resolution Center is now available in AWS Support",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T23:00:00.000Z",
+      "summary": "AWS announces Account Resolution Center, a guided, self-service experience in AWS Support Center. Previously, customers with restricted account access completed verification or recovery through separate tools and communications, often contacting multiple AWS teams without a single view of required actions and status. Account Resolution Center streamlines account verification and recovery in a unified experience with guided steps and clear progress tracking at no additional cost.\n \nFor account verification, customers can provide requested identity or business information and documents. For account recovery, customers can secure account access, review the resources found in their account, confirm which ones they did not authorize, and submit their recovery request. After customers complete the required actions, AWS reviews their request and restores account access when the requirements are met. Customers can choose Get Help for additional assistance.\n \nAccount Resolution Center is available to AWS customers in the US East (N. Virginia) and supports all 13 AWS Management Console languages. To get started, sign in to AWS Support Center as the account root user and open Account Resolution Center. To learn more about account verification and recovery, see the Support User Guide."
+    },
+    {
+      "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T23:00:00.000Z",
+      "summary": "Amazon S3 Tables now support up to 100,000 tables per table bucket, an increase from 10,000. Combined with the quota of 100 table buckets per AWS Region, you can now create up to 10 million tables per Region in an AWS account. The higher quota applies by default to all accounts at no additional cost.\n \nThe higher quota helps you scale data lakes that use many tables, such as platforms that create a table for each tenant, application, or data source, or workloads that create tables dynamically. You can keep related tables in a single table bucket and apply bucket-level settings, such as encryption, access policies, and replication, to all of them, without splitting them across buckets to stay under the quota.\n \nThe higher table quota is available in all AWS Regions where S3 Tables is available. To learn more, visit the Amazon S3 Tables product page and S3 Tables AWS Regions, endpoints, and service quotas."
+    },
+    {
+      "title": "Amazon Aurora DSQL previews always-online upgrade to MVR 2026.1",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-major-version-upgrades-preview/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T22:43:00.000Z",
+      "summary": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version release while it remains online and accessible. Aurora DSQL is a serverless, distributed SQL database with PostgreSQL compatibility and active-active multi-Region availability.\n \nDuring an upgrade, your cluster runs both versions over the same data, and reads and writes continue throughout. You connect to the new version by naming it in your connection, test your applications against it, and then make it the cluster's default. Until you decommission the previous version, you can switch back or cancel the upgrade. To try the preview, create an ephemeral cluster in the Aurora DSQL console and choose an early-access feature. Choose Major version upgrades to upgrade a cluster from MVR.2025.1, or Latest DSQL major version to start a new cluster on MVR.2026.1. Ephemeral clusters are single-Region and are automatically deleted with their data after a lifetime of up to 7 days.\n \nThe preview is available in all AWS Regions where Aurora DSQL is available, at standard Aurora DSQL pricing. To learn more, see upgrading cluster versions and early-access features and ephemeral clusters in the Aurora DSQL User Guide."
+    },
+    {
+      "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
+      "link": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/",
+      "source": "AWS Security Blog",
+      "pubDate": "2026-12-08T21:36:32.000Z",
+      "summary": "Amazon Web Services (AWS) now supports one-time passcode (OTP) verification for accepting invitations in AWS Organizations. This helps protect your accounts from unauthorized transfers between organizations. When an invitation requires an OTP, Organizations sends it to the invited account’s primary email address, and nobody can accept the invitation until the OTP is entered. For these […]"
+    },
+    {
+      "title": "Amazon Connect Customer supports information extraction for customer emails",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T20:15:00.000Z",
+      "summary": "Amazon Connect Customer automatically extracts key details from customer emails and their attachments so you can prioritize urgent requests, route emails to the right team, and resolve customer issues faster. The new Information Extraction flow block identifies the customer's intent, sentiment, and language and captures values you specify, such as order IDs and application numbers.\n \nTo get started, describe what to extract under the Information Extraction tab in the Rules section and use the Information Extraction block in your inbound flows to act on the extracted values. For example, when a customer emails about the status of their loan application, the flow routes it by intent to the loan servicing team. The specialist sees the loan application number, extracted from the attached loan documents, directly in the agent workspace without opening the attachment.\n \nAmazon Connect Customer email information extraction is available in the US East (N. Virginia), US West (Oregon), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), Canada (Central), Europe (Frankfurt), and Europe (London) regions.\n \nTo learn more, see the documentation or visit the Amazon Connect Customer website."
+    },
+    {
+      "title": "2026 ISO and CSA STAR certificates now available with two additional services",
+      "link": "https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/",
+      "source": "AWS Security Blog",
+      "pubDate": "2026-12-08T17:14:13.000Z",
+      "summary": "Amazon Web Services (AWS) successfully completed an onboarding audit with no findings for ISO 9001:2015, 27001:2022, 27017:2015, 27018:2019, 27701:2019, 20000-1:2018, and 22301:2019, and Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0. EY Certify Point auditors conducted the audit and reissued the certificates on August 24, 2026. The objective of the audit was to […]"
+    },
+    {
+      "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T17:00:00.000Z",
+      "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQL release notes.\n \nAmazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version.\n \nYou can upgrade your database using Amazon RDS Blue/Green Deployments, in-place upgrade, or restore from a snapshot. Learn more about performing version upgrades in the Amazon RDS User Guide. This release is supported in all AWS Regions where Amazon RDS for MySQL is available. Learn more about pricing details at Amazon RDS for MySQL pricing.\n \nAmazon RDS for MySQL makes it simple to set up, operate, and scale MySQL deployments in the cloud. Create or update a fully managed Amazon RDS database in the Amazon RDS Management Console or by using the AWS Command Line Interface (AWS CLI)."
+    },
+    {
+      "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T17:00:00.000Z",
+      "summary": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment, allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compatible Edition. This preview supports the open-source pg_textsearch extension and data groups. The pg_textsearch extension brings BM25 full-text ranking to Aurora PostgreSQL, so you can combine BM25 keyword relevance with pgvector semantic similarity in SQL to build hybrid search for applications such as retrieval-augmented generation (RAG), where queries often contain exact terms like product codes or names. Data groups simplify multi-tenancy by letting you encrypt each tenant’s data with its own AWS KMS key, restore it independently, and move it to a different cluster in seconds without application changes.\n \nPostgreSQL 19.0 introduces the REPACK command, which unifies and replaces VACUUM FULL and CLUSTER, so you can rebuild a bloated table using REPACK (CONCURRENTLY) without blocking reads or writes. Autovacuum can now vacuum a table’s indexes in parallel and prioritizes tables using a scoring system, exposed in the new pg_stat_autovacuum_scores view, so routine maintenance scales better on large databases. The new pg_plan_advice and pg_stash_advice modules let you guide query planner decisions. Refer to the PostgreSQL community announcement for more details.\n \nAmazon RDS Database Preview Environment DB clusters are retained for a maximum period of 60 days and are automatically deleted after the retention period, along with their backups and snapshots. A snapshot created in the Preview Environment cannot be copied to a production environment. You can use the PostgreSQL dump and load functionality to import or export your databases from the Preview Environment. Amazon RDS Database Preview Environment DB clusters are priced as per the pricing in the US East (Ohio) Region."
+    },
+    {
+      "title": "AWS Direct Connect announces 100G expansion near Paris, France",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T17:00:00.000Z",
+      "summary": "Today, AWS announced the expansion of 10 Gbps and 100 Gbps dedicated connections with MACsec encryption capabilities at the existing AWS Direct Connect location in the Digital Realty PAR7 data center near Paris, France. You can now establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud Regions, and AWS Local Zones from this location.\n  The Direct Connect service enables you to establish a private, physical network connection between AWS and your data center, office, or colocation environment. These private connections can provide a more consistent network experience than those made over the public internet. \n  For more information on the over 150 Direct Connect locations worldwide, visit the locations section of the Direct Connect product detail pages. Or, visit our getting started page to learn more about how to purchase and deploy Direct Connect."
+    },
+    {
+      "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T08:00:00.000Z",
+      "summary": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your accounts from unauthorized transfers between organizations.\n \nPreviously, any IAM principal in an invited account with the organizations:AcceptHandshake permission could accept an invitation on its own. With this launch, when an invitation requires an OTP verification, AWS Organizations sends an OTP to the invited account's primary (root user) email address, and the invitee must enter it in the AWS Management Console or via the AcceptHandshake API to complete the transfer. When an OTP is required, an IAM permission alone is not sufficient to accept the invitation; the account owner's email acts as an out-of-band second factor. This is especially valuable for customers securely managing large, multi-account estates and for account migrations between organizations.\n \nThis feature is available in the US East (N. Virginia) Region. To learn more, see Accepting or declining account invitations with AWS Organizations and AWS Organizations adds one-time passcode verification to organization invitations."
+    },
+    {
+      "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T08:00:00.000Z",
+      "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role session.\n \nYour IdP applies these controls by including new AWS namespaced claims in the OIDC tokens it issues. AWS STS evaluates these claims during AssumeRoleWithWebIdentity API calls to ensure that the requested IAM role is authorized by your IdP and that the resulting role session uses the name and maximum duration your IdP specifies. These claims are optional, and existing integrations continue to work without changes.\n \nThis capability is available in all AWS commercial Regions, the AWS GovCloud (US) Regions, the China Regions, and the AWS European Sovereign Cloud (Germany) Region. To learn more, see AssumeRoleWithWebIdentity API Reference and Available keys for AWS STS in the IAM User Guide."
+    },
+    {
+      "title": "AWS HealthOmics now supports flexible accelerator selection",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T08:00:00.000Z",
+      "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of instances, increasing the speed at which your task is placed on an instance. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows.\n \nWith flexible accelerator selection, you can specify multiple compatible accelerator types and instance sizes using vCPU and memory ranges, as well as any disks requirement you set. HealthOmics will search every matching instance type simultaneously and run the task on the first available match, rather than searching sequentially in the cost-based or generation-based order of the predefined accelerator bundles that HealthOmics offers. Researchers and bioinformaticians running accelerator-intensive pipelines, such as variant calling, protein modeling, or whole genome sequencing (WGS), can use flexible accelerator selection to reduce time spent diagnosing and resubmitting runs due to accelerator constraints and keep production workflows running.\n \nFlexible accelerator selection is available for WDL and Nextflow workflows in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, see flexible accelerator selection in the AWS HealthOmics User Guide."
+    },
+    {
+      "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T08:00:00.000Z",
+      "summary": "Amazon S3 Tables now support Amazon CloudWatch metrics for table replication, so you can track how up to date each replica table is, with metrics updated every minute. With Amazon S3 Tables replication metrics, you can now track replication latency, table updates pending replication, and whether table updates replicated successfully.\n \nYou can view replication metrics for a single table, or aggregated across a namespace or table bucket. You can also set CloudWatch alarms to notify you when a metric crosses a threshold you choose.\n \nReplication metrics are available in all AWS Regions where S3 Tables replication is available. You can turn them on for each replication destination using the Amazon S3 console, AWS SDKs, S3 Tables API, or AWS CLI, and standard CloudWatch charges apply. To learn more, see the S3 Tables product page, Replicating S3 Tables in the Amazon S3 User Guide, and Amazon CloudWatch pricing."
+    },
     {
       "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
@@ -112,104 +210,6 @@
       "source": "AWS What's New",
       "pubDate": "2026-12-07T14:35:00.000Z",
       "summary": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resiliency needs of the AWS European Sovereign Cloud.\n \nElastiCache durability stores your data in a Multi-AZ transactional log, which supports fast failover, recovery, and node restarts. You can choose from two write options. Synchronous writes persist data across at least two Availability Zones before responding to the client, providing zero data loss with single-digit millisecond write latency. Asynchronous writes persist data after responding to the client, keeping microsecond write latency at no additional cost. With asynchronous writes, up to 10 seconds of uncommitted data could be lost in a rare failure. Both options keep microsecond read latency. Customers can use durability for workloads such as long-term memory for AI agents, agent workflow state, retrieval-augmented generation (RAG) knowledge bases, payment tokenization, and real-time inventory management.\n \nDurability is supported for Valkey 9.0 and newer. You can enable it when you create a new cluster through the AWS Management Console, AWS SDK, or AWS CLI. To learn more, see the  ElastiCache durability documentation  and  Amazon ElastiCache pricing ."
-    },
-    {
-      "title": "Amazon Connect Customer now supports multilingual conversational analytics",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-07T08:00:00.000Z",
-      "summary": "Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment analysis and redaction, are applied per language where available, and the summary is generated in the most spoken language.\n \nThe set of languages is configured in a single flow block, eliminating the need for conditional logic or multiple flow blocks. For example, a flow can start by enabling conversational analytics, then provide customers with a greeting and a choice of language. Conversational analytics seamlessly transitions across the language choice and continues tracking language switches throughout the interaction.\n \nTo learn more about conversational analytics, see the Connect Customer Administrator Guide. For a list of conversational analytics features by AWS Region, refer to Availability of Connect Customer features by Region. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer website."
-    },
-    {
-      "title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-07T08:00:00.000Z",
-      "summary": "Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations. Additionally, when automated interactions require human assistance, agents first receive a summary of the AI interaction, helping them understand context immediately and quickly address customer needs.\n \nTo learn more about conversational analytics, see the Connect Customer Administrator Guide. For a list of conversational analytics features by AWS Region, refer to Availability of Connect Customer features by Region. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer website."
-    },
-    {
-      "title": "AWS Free Tier adds new ways to earn credits with AWS Amplify and Amazon DynamoDB",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/free-tier-credits-amplify-dynamodb/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-07T08:00:00.000Z",
-      "summary": "New AWS customers can now earn AWS Free Tier credits with two new activities: deploying a full-stack web app with AWS Amplify and creating a table with Amazon DynamoDB. Each activity guides you step by step from the AWS Console Home so you can get hands-on with AWS services. With seven activities available, choose any five and earn USD $20 for each, up to USD $100 in additional credits, on top of the USD $100 you receive when you sign up..\nIn the Amplify activity, you launch a React, Next.js, Astro, or Nuxt app with a managed database and user sign-in. You can deploy from Git, from a zip file, or with an AI agent, and Amplify builds and hosts the app with no servers to manage. In the DynamoDB activity, you create a table and learn the essential settings for a serverless, fully managed NoSQL database.\nThe activities are available to new customers on the Free account plan and the Paid account plan. You can find them in the Explore AWS widget on the AWS Console Home dashboard.\nTo learn more, see Earning additional credits in the AWS Billing User Guide, or visit AWS Free Tier."
-    },
-    {
-      "title": "AWS IoT Core now supports custom domain names for the AWS IoT credential provider",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-custom-domain-credentials/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-07T08:00:00.000Z",
-      "summary": "AWS IoT Core now enables you to use configurable endpoints, including custom domain names, when your devices request temporary credentials from the AWS IoT credential provider to securely call other AWS services. Your devices can now use domains you own for both messaging and credentials, and hence AWS endpoint names need not be hard coded into device firmware. This makes it easier to manage, migrate, and scale your device fleet.\n \nThe AWS IoT credential provider lets devices exchange their X.509 certificates for temporary credentials from AWS Security Token Service (AWS STS). Devices then use these credentials to call AWS services such as Amazon Kinesis Video Streams and Amazon Simple Storage Service. With the new launch, devices can use your own custom domain names to get credentials, the same way they already do for IoT messaging. This keeps your branding consistent and reduces the number of endpoints you configure on each device.\n \nConfigurable endpoint support for AWS IoT credential provider endpoint is available in all AWS Regions where AWS IoT Core is available. AWS IoT credential provider endpoints are supported at no additional charge. For more information, refer to the AWS IoT Core developer guide."
-    },
-    {
-      "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-07T08:00:00.000Z",
-      "summary": "Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are part of the AWS 7th generation and are powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). U7in-16TB instances offer 16 TiB of DDR5 memory, enabling customers to scale transaction processing throughput in a fast growing data environment.\n \nU7in-16TB instances provide 896 vCPUs, up to 100 Gbps of Amazon EBS bandwidth for faster data loading and backups, and 200 Gbps of network bandwidth with support for ENA Express. U7i instances are well suited for customers running mission critical in-memory databases such as SAP HANA, Oracle, and SQL Server.\n \nTo learn more about U7i instances, visit the Amazon EC2 U7i instances page."
-    },
-    {
-      "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-07T08:00:00.000Z",
-      "summary": "Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Customers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can now use Claude Sonnet 5.5 while keeping inference processing within Japan.\nWith the Japan geographic inference profile, Amazon Bedrock routes requests between the Tokyo and Osaka Regions to help maintain throughput and availability during peak demand, while customer data stays within Japan. This helps organizations with data residency requirements, including those in financial services, healthcare, and the public sector, adopt Claude Sonnet 5.5 for coding, agentic workflows, and knowledge work. Claude Sonnet 5.5 is also available with Global cross-Region inference for workloads that need the highest throughput without geographic constraints.\nTo get started, use the inference profile ID jp.anthropic.claude-sonnet-5-5 from Asia Pacific (Tokyo) or Asia Pacific (Osaka). To learn more, see the Claude Sonnet 5.5 model card and regional availability."
-    },
-    {
-      "title": "AWS Interconnect - last mile is now generally available with Megaport",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-04T22:55:00.000Z",
-      "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with Megaport. You can now connect your data center, branch office, or colocation facility to AWS through Megaport's network of more than 1,200 enabled data centers across 31 countries.\nAWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA up to the Direct Connect port, with zero downtime maintenance. Traffic between AWS and partner edge devices is encrypted with MACsec by default. You can scale bandwidth from 1 Gbps to 100 Gbps on demand in the AWS Management Console.\nIn October, Megaport launched support for AWS Interconnect - last mile in preview and adopted the open specification that powers the service. With today's GA launch, you get the same consistent, simple experience across Lumen, AT&T, and Megaport, with Equinix available in preview.\nInterconnect - last mile connections with Megaport are available through the San Jose and Northern Virginia metros. You can create connections from the AWS Management Console or the Megaport portal, or using AWS CLI, or AWS Interconnect API. For pricing, see AWS Interconnect - last mile pricing. To learn more, see the AWS Interconnect - last mile documentation."
-    },
-    {
-      "title": "Introducing AWS Credential Daemon",
-      "link": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
-      "source": "AWS Security Blog",
-      "pubDate": "2026-12-04T21:57:05.000Z",
-      "summary": "Developer workstations have quietly become one of the hardest and most overlooked places in the enterprise to secure. Unlike tightly secured production environments, a developer’s laptop is built for speed and broad reach. To get work done, developers and their coding agents hold standing access across code repositories, build pipelines, and cloud accounts. Today, we’re […]"
-    },
-    {
-      "title": "GLM 5.4 by Z.ai is now generally available on Amazon Bedrock",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-04T21:43:00.000Z",
-      "summary": "Amazon Bedrock now supports GLM 5.4 from Z.ai, a model that extends coding beyond traditional software development to tasks such as building games, creating videos, and designing 3D and mechanical models. Customers using GLM 5.4 on Amazon Bedrock get Z.ai's latest flagship model with the security and compliance posture of AWS.\n \nGLM 5.4 is Z.ai's first model built on a Loop Transformer architecture. It runs 28 layers of the GLM-5 base model across two iterations, so it reasons more deeply at a 750B-parameter scale without adding parameters. Z.ai reports intelligence comparable to models with 2T to 3T parameters. GLM 5.4 combines a 1-million-token context window with up to 128K output tokens, and its Low, High, and Highest reasoning settings let you balance latency and token consumption against task difficulty.\n \nGLM 5.4 is available to eligible enterprise customers and is accessible through the US and Global cross-Region inference profiles. To get started, you can access the model in the Amazon Bedrock console or programmatically through supported Amazon Bedrock APIs. For information about supported AWS Regions, endpoints, APIs, features, inference profiles, and pricing, see the Amazon Bedrock documentation. To learn more, visit the Amazon Bedrock product page."
-    },
-    {
-      "title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
-      "link": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
-      "source": "AWS Security Blog",
-      "pubDate": "2026-12-04T18:03:27.000Z",
-      "summary": "This week we introduced a capability to provide each workload, including each AI agent, a unique identity in AWS Identity and Access Management (IAM) with IAM agent and workload identity. You manage these identities centrally across your organization, and AWS Security Token Service (AWS STS) checks facts about each workload before it issues short-lived credentials. […]"
-    },
-    {
-      "title": "Accelerating the adoption of post-quantum cryptography",
-      "link": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
-      "source": "AWS Security Blog",
-      "pubDate": "2026-12-03T03:45:45.000Z",
-      "summary": "Amazon joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) urging companies to adopt post-quantum cryptography (PQC). AWS has been preparing for this transition for more than a decade, and we were among the first companies to develop post-quantum cryptography that was validated by the National […]"
-    },
-    {
-      "title": "AWS Cloud WAN now supports Policy Dry Run",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-02T20:00:00.000Z",
-      "summary": "AWS Cloud WAN now supports Policy Dry Run. You can preview the impact of a core network policy change before it goes live. As global networks grow across Regions, segments, and hybrid connections, one policy update can affect connectivity everywhere. Dry Run lets you validate changes safely, catch misconfigurations before they cause outages, and make changes to your network with confidence.\nDry Run compares the routes your new policy version would produce with the routes in effect today, in every segment, network function group, and edge location. It marks each route as added, removed, modified, or unmodified, and flags overlapping routes. For a network-wide view, you can onboard AWS Ops Agent for networking to get an impact summary of the Regions, attachments, and routes that change, broken down by segment. You can also ask Network Agent more detailed questions about your latest dry run. Dry Run is read-only. It never changes how traffic is forwarded, and it doesn't block deployment. Core network owners can run it on any policy version that's ready to deploy, using the AWS Console, AWS CLI, or AWS SDKs.\nAWS Cloud WAN Policy Dry Run is available in all AWS Regions where AWS Cloud WAN is available. To learn more, see the AWS Cloud WAN User Guide."
-    },
-    {
-      "title": "AWS helps agents do more with your data",
-      "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
-      "source": "AWS News Blog",
-      "pubDate": "2026-12-02T16:31:02.000Z",
-      "summary": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale."
-    },
-    {
-      "title": "AWS Ops Agent code change risk analysis is now generally available",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-02T16:00:00.000Z",
-      "summary": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can request an analysis through custom agents, chat, or webhooks, or turn on automatic pull request analysis for your developers' code repositories.\n \nCode change risk analysis uses production intelligence to check whether a code change will break your observability metrics and alarms. It also checks whether AWS Identity and Access Management (IAM) or resource policies in your production environments will stop the code change from working as expected, and whether data flows will fail in a target production environment.\n \nYou can now set review depth for each branch in a repository. Static code analysis delivers faster, more cost-efficient reviews. Verification testing provides deeper validation, confirming findings for more accurate results. For example, reviews requested by a coding agent can run static analysis, while merges to the main branch run verification testing. You configure branch settings in the .aws-code-review.yaml file, and you can choose review depth in chat or through MCP. Verification testing environments support customer managed keys in AWS Key Management Service (AWS KMS).\n \nFor preview customers, release readiness review is now code change risk analysis. Release testing will no longer be available as of December 2, 2026.\n \nCode change risk analysis is available in all commercial AWS Regions where AWS Ops Agent is available. It is available at no additional cost through February 2, 2027. After that, static analysis and verification testing will be billed as separate line items at different rates. To learn more, visit the pricing page and the User Guide. To get started, connect your code repositories in your Agent Space."
     }
   ]
 }
