@@ -1,6 +1,55 @@
 {
-  "lastUpdated": "2026-12-09T08:45:19.617Z",
+  "lastUpdated": "2026-12-10T12:14:47.505Z",
   "items": [
+    {
+      "title": "You can now talk with AWS Quick (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-09T18:44:00.000Z",
+      "summary": "You can now have a spoken conversation with AWS Quick about your calendar, email, and messages on desktop and mobile, in preview. This update is built for moments when you need answers and typing isn’t practical, like when you’re between meetings or away from your desk.\n \nFor example, you can catch up on unread email and ask Quick to draft replies while walking to your next meeting. For multi-step requests, such as research, voice mode hands the work to Quick and tells you when results are ready. When an action needs your approval, such as sending an email, you approve it on screen.\n \nYou can talk with Quick in the US East (N. Virginia) and US West (Oregon) Regions.\n \nTo learn more, see Using voice mode in the AWS Quick User Guide. To get started with Quick, visit AWS Quick."
+    },
+    {
+      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-09T18:06:00.000Z",
+      "summary": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your data within seconds.\n \nTo get started, register your Amazon Redshift Serverless namespaces or provisioned clusters with Amazon Redshift multi-warehouse using the Amazon Redshift console or AWS CLI. You can then query all registered namespaces and clusters from any Amazon Redshift warehouse in your account using the Redshift query editor or any supported SQL client.\n \nAmazon Redshift federated permissions is available at no additional cost in supported AWS Regions. To learn more, visit the Amazon Redshift documentation."
+    },
+    {
+      "title": "AWS Transform now validates modernized .NET applications (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-09T17:00:00.000Z",
+      "summary": "Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform. AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI validation, and functional validation. When AWS Transform finds a difference, it updates the code to resolve it. The transformation report includes each validation result, so you can review evidence of how the transformation was verified.\n \nCode completeness validation confirms that all of the original code has an equivalent in the transformed code, with no missing code or stubs. To run UI and functional validation, select the Run and validate applications option when you start a job in Visual Studio or in the AWS Transform web experience. For jobs started in the web experience, validation runs in Visual Studio. After AWS Transform verifies the build locally, it launches the original and transformed applications and compares them. For web front ends, UI validation opens each page, captures before-and-after screenshots, and resolves differences in appearance or layout. For Web API back ends, functional validation calls each endpoint, compares the before-and-after responses, and resolves differences. The transformation report shows the screenshots and responses side by side.\n \nThese capabilities are available at no additional cost in the following AWS Regions: US East (N. Virginia), Canada (Central), Asia Pacific (Mumbai), Asia Pacific (Seoul), Asia Pacific (Sydney), Asia Pacific (Tokyo), Europe (Frankfurt), and Europe (London).\n \nTo learn more, refer to Testing and validation in the AWS Transform User Guide."
+    },
+    {
+      "title": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-09T08:00:00.000Z",
+      "summary": "The AWS Workload Credentials Provider now supports Region failover, improving availability for applications that use AWS Secrets Manager during Regional disruptions or throttling. If your primary Region becomes unavailable, the provider automatically retrieves secrets from a failover Region that you configure, so your applications can continue to retrieve secrets during a Regional disruption.  \n \nThe provider always tries your primary Region first and fails over only when it encounters errors that might succeed in another Region, such as service errors, timeouts, or throttling. For role-based access, the provider also fails over AWS STS credential requests.\n \nTo use this feature, configure a default failover Region or specify different failover Regions for individual secrets. Your secrets need to exist in both Regions with the same name and value. Secrets Manager multi-Region secrets handle this automatically.  \n \nRegion failover is available in all AWS Regions where AWS Secrets Manager is available. To get started, see the documentation and the GitHub repository."
+    },
+    {
+      "title": "AWS Direct Connect announces maintenance signaling BGP communities",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-09T08:00:00.000Z",
+      "summary": "AWS Direct Connect now signals planned maintenance events using BGP communities, giving customers an explicit trigger to fail over traffic before routes are withdrawn. Previously, Direct Connect prepended the AS path before maintenance, but this wasn't always sufficient to shift traffic — particularly when customers use AS path prepending at varying lengths in their own networks. The existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance: 7224:2200 and the RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0).\n \nCustomers can configure their routers to match these communities and reroute traffic according to their own routing policy while routes are still being advertised on the maintenance path. For example, an import policy can lower local preference or prepend the customer's own ASN when 7224:2200 is present. Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively. Once configured, the policy applies to all future maintenance events automatically — no per-event action required.\n \nThis feature is available on private virtual interfaces and transit virtual interfaces across all AWS Direct Connect locations.\n \nTo learn more, see the Direct Connect maintenance documentation."
+    },
+    {
+      "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-09T08:00:00.000Z",
+      "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included instances to Developer Edition, and from Developer Edition instances to BYOM. With BYOM, you can bring your own SQL Server licenses through License Mobility benefits and still get the fully managed experience of Amazon RDS.\n \nYou can now upgrade your existing BYOM DB instances to a newer SQL Server major version, such as SQL Server 2019 to SQL Server 2022, without re-creating them. You can also restore snapshots of License Included Standard and Enterprise Edition instances to Developer Edition, and snapshots of Developer Edition instances to BYOM Standard and Enterprise Edition. For example, you can copy a production License Included database into a low-cost Developer Edition instance for development and testing. Also, after you validate your workload on Developer Edition, you can restore it to BYOM Standard or Enterprise Edition for production, using your own SQL Server licenses.\n \nThese features are available in all AWS Regions where Amazon RDS for SQL Server BYOM and Developer Edition are available, including the AWS GovCloud (US) Regions. To learn more, see Bring Your Own Media for Amazon RDS for SQL Server and Working with SQL Server Developer Edition on RDS for SQL Server. For pricing details, see Amazon RDS for SQL Server Pricing."
+    },
+    {
+      "title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-09T08:00:00.000Z",
+      "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now includes a cluster insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your Amazon EKS clusters for issues that can affect operations and upgrades. The new insight helps platform teams keep worker nodes connected during a cluster CA rotation.\nWorker nodes that don't trust the successor CA lose connectivity to the cluster when it is activated. AWS automatically updates Amazon EKS Auto Mode and AWS Fargate worker nodes so they stay connected, while you update the nodes you manage, such as managed node groups. The insight appears automatically when a CA rotation on your cluster requires action, and it shows the readiness status of each worker node, along with the activation date and a recommended next step.\nThe CA rotation worker node status insight is available in the Amazon EKS console and API at no additional cost, and there is nothing to enable. It is available in all AWS Regions where Amazon EKS CA rotation is available. To learn more, see Rotate the EKS cluster certificate authority (CA) and the cluster insights documentation."
+    },
     {
       "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
@@ -28,6 +77,13 @@
       "source": "AWS What's New",
       "pubDate": "2026-12-08T22:43:00.000Z",
       "summary": "Amazon Aurora DSQL now offers a preview of Major Version Release 2026.1 (MVR.2026.1), a new Aurora DSQL major version that features PostgreSQL 18. This preview also introduces always-online major version upgrades, which move a cluster to a new major version release while it remains online and accessible. Aurora DSQL is a serverless, distributed SQL database with PostgreSQL compatibility and active-active multi-Region availability.\n \nDuring an upgrade, your cluster runs both versions over the same data, and reads and writes continue throughout. You connect to the new version by naming it in your connection, test your applications against it, and then make it the cluster's default. Until you decommission the previous version, you can switch back or cancel the upgrade. To try the preview, create an ephemeral cluster in the Aurora DSQL console and choose an early-access feature. Choose Major version upgrades to upgrade a cluster from MVR.2025.1, or Latest DSQL major version to start a new cluster on MVR.2026.1. Ephemeral clusters are single-Region and are automatically deleted with their data after a lifetime of up to 7 days.\n \nThe preview is available in all AWS Regions where Aurora DSQL is available, at standard Aurora DSQL pricing. To learn more, see upgrading cluster versions and early-access features and ephemeral clusters in the Aurora DSQL User Guide."
+    },
+    {
+      "title": "Amazon ECS now provides Quick Search in the AWS Management Console",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T21:40:00.000Z",
+      "summary": "Amazon Elastic Container Service (Amazon ECS) now provides Quick Search in the AWS Management Console, a single entry point to find any Amazon ECS resource by its ID, ARN, or name. With this launch, customers can paste an identifier from an alarm, log line, or stack output and go directly to the resource's detail page without knowing which cluster it belongs to, reducing the time it takes to locate resources and troubleshoot issues.\n \nQuick Search introduces a search experience that you can open from any Amazon ECS page with Cmd+K (Ctrl+K on Windows and Linux). As you type, it shows matching services, clusters, task definitions, capacity providers, and container instances, each labeled by resource type. You can also paste an ARN, or a task ID from an alarm or a log line, to go straight to the resource. Recently visited resources appear as soon as you open Quick Search, and you can navigate results entirely from the keyboard, making it easier to move from an alert to the resource you need to investigate.\n \nQuick Search is available at no additional charge in all AWS commercial Region. To get started, navigate to Amazon ECS in the AWS Management Console and press Cmd+K or choose Quick search in the navigation pane."
     },
     {
       "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
@@ -79,18 +135,18 @@
       "summary": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation. This helps protect your accounts from unauthorized transfers between organizations.\n \nPreviously, any IAM principal in an invited account with the organizations:AcceptHandshake permission could accept an invitation on its own. With this launch, when an invitation requires an OTP verification, AWS Organizations sends an OTP to the invited account's primary (root user) email address, and the invitee must enter it in the AWS Management Console or via the AcceptHandshake API to complete the transfer. When an OTP is required, an IAM permission alone is not sufficient to accept the invitation; the account owner's email acts as an out-of-band second factor. This is especially valuable for customers securely managing large, multi-account estates and for account migrations between organizations.\n \nThis feature is available in the US East (N. Virginia) Region. To learn more, see Accepting or declining account invitations with AWS Organizations and AWS Organizations adds one-time passcode verification to organization invitations."
     },
     {
-      "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-08T08:00:00.000Z",
-      "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role session.\n \nYour IdP applies these controls by including new AWS namespaced claims in the OIDC tokens it issues. AWS STS evaluates these claims during AssumeRoleWithWebIdentity API calls to ensure that the requested IAM role is authorized by your IdP and that the resulting role session uses the name and maximum duration your IdP specifies. These claims are optional, and existing integrations continue to work without changes.\n \nThis capability is available in all AWS commercial Regions, the AWS GovCloud (US) Regions, the China Regions, and the AWS European Sovereign Cloud (Germany) Region. To learn more, see AssumeRoleWithWebIdentity API Reference and Available keys for AWS STS in the IAM User Guide."
-    },
-    {
       "title": "AWS HealthOmics now supports flexible accelerator selection",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
       "source": "AWS What's New",
       "pubDate": "2026-12-08T08:00:00.000Z",
       "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of resource requirements for a task, rather than a single accelerator type and size. This allows HealthOmics to search a broader set of instances, increasing the speed at which your task is placed on an instance. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows.\n \nWith flexible accelerator selection, you can specify multiple compatible accelerator types and instance sizes using vCPU and memory ranges, as well as any disks requirement you set. HealthOmics will search every matching instance type simultaneously and run the task on the first available match, rather than searching sequentially in the cost-based or generation-based order of the predefined accelerator bundles that HealthOmics offers. Researchers and bioinformaticians running accelerator-intensive pipelines, such as variant calling, protein modeling, or whole genome sequencing (WGS), can use flexible accelerator selection to reduce time spent diagnosing and resubmitting runs due to accelerator constraints and keep production workflows running.\n \nFlexible accelerator selection is available for WDL and Nextflow workflows in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, see flexible accelerator selection in the AWS HealthOmics User Guide."
+    },
+    {
+      "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-08T08:00:00.000Z",
+      "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role session.\n \nYour IdP applies these controls by including new AWS namespaced claims in the OIDC tokens it issues. AWS STS evaluates these claims during AssumeRoleWithWebIdentity API calls to ensure that the requested IAM role is authorized by your IdP and that the resulting role session uses the name and maximum duration your IdP specifies. These claims are optional, and existing integrations continue to work without changes.\n \nThis capability is available in all AWS commercial Regions, the AWS GovCloud (US) Regions, the China Regions, and the AWS European Sovereign Cloud (Germany) Region. To learn more, see AssumeRoleWithWebIdentity API Reference and Available keys for AWS STS in the IAM User Guide."
     },
     {
       "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
@@ -154,62 +210,6 @@
       "source": "AWS What's New",
       "pubDate": "2026-12-07T17:00:00.000Z",
       "summary": "Today, AWS HealthOmics adds custom output prefixes, giving you control over where run outputs land in Amazon S3. This simplifies integration of run outputs into downstream systems, eliminating the need to move files after a run completes. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully managed bioinformatics workflows.\n \nBy default, HealthOmics organizes run outputs under additional prefixes, including a run identifier, within the Amazon S3 output URI you specify when you start a run. This prevents runs that share the same output URI from overwtiting one another.'s outputs. With custom output prefixes, you can choose to omit these default prefixes, so outputs land exactly where your pipelines and analysis tools expect them. \n \nCustom output prefixes is available across all three supported workflow languages: Nextflow, WDL, and CWL and in all AWS Regions where AWS HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo). To learn more, visit the AWS HealthOmics run outputs documentation."
-    },
-    {
-      "title": "How IBM automated IAM access key governance at enterprise scale",
-      "link": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/",
-      "source": "AWS Architecture Blog",
-      "pubDate": "2026-12-07T16:59:46.000Z",
-      "summary": "IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in your own environment."
-    },
-    {
-      "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
-      "link": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/",
-      "source": "AWS Architecture Blog",
-      "pubDate": "2026-12-07T16:11:10.000Z",
-      "summary": "Bajaj General Insurance modernized its centralized observability platform with Amazon OpenSearch Service, moving off a 15 TB PostgreSQL backend. Learn how tiered storage, Amazon ElastiCache for Redis, and OpenSearch Dashboards cut log search from tens of seconds to milliseconds and gave every engineering team self-service access."
-    },
-    {
-      "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
-      "link": "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/",
-      "source": "AWS Architecture Blog",
-      "pubDate": "2026-12-07T15:58:41.000Z",
-      "summary": "Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM workloads."
-    },
-    {
-      "title": "The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI",
-      "link": "https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/",
-      "source": "AWS Architecture Blog",
-      "pubDate": "2026-12-07T15:55:42.000Z",
-      "summary": "Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink."
-    },
-    {
-      "title": "Introducing the new Amazon Bedrock console",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-07T15:43:00.000Z",
-      "summary": "Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one streamlined workflow, so you can find the right model and move quickly from evaluation to production.\n \nStart in the model catalog to discover the latest frontier and open-weight models from leading providers, then compare them in Workbench before writing code. When you're ready to build, connect your application through the Anthropic- and OpenAI-compatible APIs you already use, or through Amazon Bedrock's Converse and InvokeModel APIs. As your applications grow, monitor usage across your account from the dashboard and turn on model invocation logging to record requests for more details.\n \nThe new console is now available in all commercial AWS Regions. To get started, open the Amazon Bedrock console."
-    },
-    {
-      "title": "Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-07T15:11:00.000Z",
-      "summary": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You can now add web grounding to applications you run on bedrock-runtime, without switching endpoints, and use it with cross-Region inference to route requests across AWS Regions for higher throughput. Web Search is a built-in, server-side tool that performs web search entirely within AWS, maintaining data residency within your secured AWS environment with zero data egress. It includes domain filtering and user location, and supports English, Spanish, French, German, Italian, and Japanese.\n \nWeb Search combines an Amazon-operated web index of tens of billions of continually refreshed documents with a knowledge graph of verified facts. It returns semantic snippets instead of raw pages, so results fit efficiently in the model's context window with low latency. With one tool added to your OpenAI Responses API request, Bedrock handles the search server-side and returns a grounded response with citations.\n \nWeb Search on bedrock-runtime is generally available today  through US and Global cross-Region inference profiles. Authorization, tool invocation, and AWS CloudTrail logging stay in your source Region. Model inference runs in a Region that your selected inference profile allows. To get started, see the Amazon Bedrock User Guide. For cost details, visit the Amazon Bedrock pricing page."
-    },
-    {
-      "title": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda",
-      "link": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/",
-      "source": "AWS Architecture Blog",
-      "pubDate": "2026-12-07T14:43:57.000Z",
-      "summary": "Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are easy to get wrong."
-    },
-    {
-      "title": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/elasticache-durability-european-sovereign-cloud/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-07T14:35:00.000Z",
-      "summary": "Durability for Amazon ElastiCache for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. With durability, you can use ElastiCache for workloads that need microsecond read latency and can't tolerate data loss, while meeting the data residency, operational autonomy, and resiliency needs of the AWS European Sovereign Cloud.\n \nElastiCache durability stores your data in a Multi-AZ transactional log, which supports fast failover, recovery, and node restarts. You can choose from two write options. Synchronous writes persist data across at least two Availability Zones before responding to the client, providing zero data loss with single-digit millisecond write latency. Asynchronous writes persist data after responding to the client, keeping microsecond write latency at no additional cost. With asynchronous writes, up to 10 seconds of uncommitted data could be lost in a rare failure. Both options keep microsecond read latency. Customers can use durability for workloads such as long-term memory for AI agents, agent workflow state, retrieval-augmented generation (RAG) knowledge bases, payment tokenization, and real-time inventory management.\n \nDurability is supported for Valkey 9.0 and newer. You can enable it when you create a new cluster through the AWS Management Console, AWS SDK, or AWS CLI. To learn more, see the  ElastiCache durability documentation  and  Amazon ElastiCache pricing ."
     }
   ]
 }
