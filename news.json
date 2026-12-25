@@ -1,6 +1,20 @@
 {
-  "lastUpdated": "2026-12-24T04:17:17.534Z",
+  "lastUpdated": "2026-12-25T03:58:25.184Z",
   "items": [
+    {
+      "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-24T18:09:00.000Z",
+      "summary": "Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances.\n  M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even higher performance gains for specific workloads. M8a instances are up to 60% faster for GroovyJVM benchmark, and up to 39% faster for Cassandra benchmark compared to Amazon EC2 M7a instances. M8a instances are SAP-certified and offer 12 sizes including 2 bare metal sizes. This range of instance sizes allows customers to precisely match their workload requirements.\n  M8a instances are built using the latest sixth generation AWS Nitro Cards and ideal for applications that benefit from high performance and high throughput such as financial applications, gaming, rendering, application servers, simulation modeling, mid-size data stores, application development environments, and caching fleets.\n  To get started, sign in to the AWS Management Console. Customers can purchase these instances via Savings Plans, On-Demand instances, and Spot instances. For more information visit the Amazon EC2 M8a instance page."
+    },
+    {
+      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-24T08:30:00.000Z",
+      "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for Microsoft SQL Server 2017 CU31+GDR KB5132746 (RDS version 14.00.3570.2.v1), SQL Server 2019 CU32+GDR KB5132745 (RDS version 15.00.4510.2.v1), SQL Server 2022 CU28 KB5125472 (RDS version 16.00.4325.4.v1) and SQL Server 2025 CU11 KB5129223 (RDS version 17.00.5065.9.v1). \n \nFor additional information on the improvements and fixes included in these updates, see Microsoft documentation for KB5132746, KB5132745, KB5125472 and KB5129223. We recommend that you upgrade your Amazon RDS for SQL Server instances to apply these updates using Amazon RDS Management Console, or by using the AWS SDK or CLI. You can learn more about upgrading your database instance in the Amazon RDS SQL Server User Guide for upgrading your RDS Microsoft SQL Server DB engine."
+    },
     {
       "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
@@ -196,20 +210,6 @@
       "source": "AWS What's New",
       "pubDate": "2026-12-21T23:00:00.000Z",
       "summary": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US).\n  Network Security Manager features always-on security deployment automation that applies AWS WAF security protection to Internet facing assets like AWS Application Load Balancer. This automated approach helps security teams deploy and manage WAF rules protections efficiently, ensuring consistent security posture across targeted accounts and resources. Teams can centrally manage security policies, automatically detect configuration drift, and apply remediation by reducing the operational overhead of manual security management while maintaining comprehensive protection.\n  To see which regions AWS Network Security Manager is available in, visit the AWS Region Table. For pricing information, visit the AWS Network Security Manager Pricing page."
-    },
-    {
-      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-21T20:25:00.000Z",
-      "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS GovCloud (US-West) and AWS GovCloud (US-East) Regions. Claude Sonnet 5.6 is generally available, and Claude Opus 5.6 is available for eligible customers.\n \nClaude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large codebases, and create higher quality visual artifacts for work. Claude Opus 5.6 improves on Claude Opus 5.5 across coding, knowledge work, building visual artifacts, and physical engineering. It takes on complex engineering work such as auditing large codebases and tracing outages to their root cause. Anthropic says improved vision and spatial awareness make Claude Opus 5.6 its strongest Claude Opus model for physical simulations and engineering, animated explainers, 3D development, and video creation.\n \nClaude Sonnet 5.6 is a better Sonnet for everyday work. It improves on Claude Sonnet 5.5 across coding, agentic, and professional tasks, helping teams building on Sonnet get higher quality output on everyday work. Chief of staff and personal assistant products built on Claude Sonnet 5.6 can help with a full workday of email, scheduling, and follow-ups, and it can see longer tasks through with less back and forth. Claude Sonnet 5.6 also pairs well with Claude Opus and Claude Fable. In larger agent workflows, they can hand off routine, well-defined tasks to Claude Sonnet 5.6, which lowers costs and saves Claude Opus and Claude Fable for the hardest problems.\n \nAmazon Bedrock in AWS GovCloud (US) gives you the capabilities of both models while keeping your data within AWS GovCloud (US) infrastructure, and provides access through a unified service with AWS-managed features like Guardrails and Knowledge Bases. To learn more, see the Amazon Bedrock documentation and regional availability. To get started, visit the Amazon Bedrock console in AWS GovCloud (US)."
-    },
-    {
-      "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-21T20:13:00.000Z",
-      "summary": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. With this launch, you can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding voices to reflect your brand. The expanded voice selection covers English (Ireland, New Zealand, Singapore, South Africa, and the United States), Spanish (Spain), French (Canada), German (Switzerland), Portuguese (Brazil and Portugal), Dutch (Belgium), Arabic (Saudi Arabia and the United Arab Emirates), Japanese, Indonesian, Malay, Thai, Vietnamese, Kannada, Marathi, Tamil, Telugu, Bulgarian, Croatian, Czech, Danish, Finnish, Greek, Hebrew, Hungarian, Norwegian, Polish, Romanian, Swedish, Turkish, and Ukrainian.\n \nTo learn how to build voice AI experiences with Amazon Connect Customer’s agentic self-service capabilities, see the Conversational AI page. For supported languages and Region availability, see Supported languages and Availability of Connect Customer features by Region in the Connect Customer Administrator Guide. To learn more about Amazon Connect Customer, an agentic AI solution that helps enterprises deliver exceptional customer experiences, visit the Amazon Connect Customer website."
     }
   ]
 }
