@@ -1,6 +1,20 @@
 {
-  "lastUpdated": "2026-12-28T04:00:13.076Z",
+  "lastUpdated": "2026-12-29T05:24:12.428Z",
   "items": [
+    {
+      "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-28T18:31:00.000Z",
+      "summary": "AWS IoT Core now supports server certificates that use the Elliptic Curve Digital Signature Algorithm (ECDSA) P-384 keys for custom domains. With custom domains, your devices connect to AWS IoT Core through a domain name you own, using a server certificate you provide. P-384 certificates improve the security posture of your custom domains, helping you better protect device connections and meet security and compliance requirements that call for P-384.\n \nWhen your devices or other clients connect to an AWS IoT Core endpoint over TLS, AWS IoT Core presents a certificate chain that the devices use to verify that they're communicating with AWS IoT Core and not a server impersonating it. Until now, custom domains have accepted server certificates with RSA 2048 and ECDSA P-256 keys, which provide 112-bit and 128-bit security strength respectively. The newly added P-384 certificates offer 192-bit security strength for stronger protection of your device connections.\n \nYou can get started by creating a domain configuration with an ECDSA P-384 certificate from AWS Certificate Manager (ACM). Before you switch, confirm that the TLS libraries on your devices support P-384. Support for P-384 server certificates for custom domains is available in all AWS Regions where AWS IoT Core is available, at no additional cost. To learn more, see Creating and configuring customer managed domains in the AWS IoT Core Developer Guide."
+    },
+    {
+      "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-28T15:00:00.000Z",
+      "summary": "AWS Quick Flows, research, and upgraded chat agents are now available in the AWS GovCloud (US-West) Region. This launch builds on the dashboards, chat agents, and data Q&A that Quick customers in AWS GovCloud (US-West) already use.\n \nWith Flows, you describe a process in chat and Quick builds an automation you can run on demand or on a schedule. Research turns a single question into an in-depth report with citations drawn from many sources. Chat agents can now work together on complex tasks, apply skills that teach Quick how your team handles a specific task, and keep working after you close your browser. Chat modes let you balance speed and depth for each request, using models available through Amazon Bedrock, and BI teams can now generate analyses and edit dashboards by asking in plain language. With Microsoft 365 GCC High connectivity (Microsoft's environment for US government data), teams can bring their Outlook, Word, OneDrive, and SharePoint content into this work, moving from a question to research, analysis, and a repeatable automation without leaving Quick.\n \n \n \nAWS GovCloud (US) Regions are AWS Regions operated by U.S. citizens on U.S. soil, purpose-built to host sensitive data and regulated workloads. Data and model inference for Quick stay within the AWS GovCloud (US-West) Region.\n \n \n \nTo get started, sign in to AWS Quick on the web. To learn more, see the Amazon Quick in AWS GovCloud (US) User Guide, Flows and skills in the AWS Quick User Guide, and the AWS Quick product page."
+    },
     {
       "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
@@ -196,20 +210,6 @@
       "source": "AWS What's New",
       "pubDate": "2026-12-21T23:31:00.000Z",
       "summary": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups.\n \nA security group acts as a virtual firewall for your EC2 instances and other AWS resources inside your VPC to control incoming and outgoing traffic. Inbound rules control the incoming traffic to a resource, and outbound rules control the outgoing traffic from the resource. Until this launch, customers had to set up security group rule limit at the account level. The account level limit applied to every security group and counted against the quota for security group rules per network interface. Customers who needed a larger rule count for any of the security groups would set higher rule limit at account level. This meant fewer number of security groups per network interface. With this launch, you can size each security group for the rules it needs and attach up to 16 security groups to each network interface. You can set the limit when you create a security group or change it later using the AWS CLI or AWS SDKs."
-    },
-    {
-      "title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-21T23:12:00.000Z",
-      "summary": "AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions, including worker startup, shutdown, and idle time between sessions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming.\n \nPreviously, Deadline Cloud cost reporting captured only compute costs during active job sessions. Now, render farm administrators and finance teams can see idle worker costs separately from in-session costs in the Deadline Cloud usage explorer. The Deadline Cloud budget manager also counts these costs toward budget spend and threshold alerts. This gives teams a more complete view of what their fleets cost, so they can plan and control spend with confidence.\n \nIdle worker cost tracking is available in all AWS Regions where Deadline Cloud is available. To learn more, visit the AWS Deadline Cloud documentation."
-    },
-    {
-      "title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-21T23:00:00.000Z",
-      "summary": "Today, AWS announces the general availability of AWS Network Security Manager in AWS GovCloud (US).\n  Network Security Manager features always-on security deployment automation that applies AWS WAF security protection to Internet facing assets like AWS Application Load Balancer. This automated approach helps security teams deploy and manage WAF rules protections efficiently, ensuring consistent security posture across targeted accounts and resources. Teams can centrally manage security policies, automatically detect configuration drift, and apply remediation by reducing the operational overhead of manual security management while maintaining comprehensive protection.\n  To see which regions AWS Network Security Manager is available in, visit the AWS Region Table. For pricing information, visit the AWS Network Security Manager Pricing page."
     }
   ]
 }
