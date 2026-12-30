@@ -1,6 +1,27 @@
 {
-  "lastUpdated": "2026-12-29T05:24:12.428Z",
+  "lastUpdated": "2026-12-30T04:19:08.004Z",
   "items": [
+    {
+      "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-29T19:50:00.000Z",
+      "summary": "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it easy to enforce AMI governance at scale through a single configuration instead of managing a list of individual account lists.\n \nCustomers can turn on organization path stamping, and EC2 will add the owning account's organization path on every new AMI created in that Region. This path persists on the AMI whether it is shared privately, across an organization, or made public, making it easy for AMI consumers to identify the source organization and filter accordingly. Customers can also add organization and OUs in Allowed AMIs, enabling them to allow AMIs from their entire organization or OU.\n \nThis feature is available in all AWS Regions at no additional cost. For more information, please visit the documentation."
+    },
+    {
+      "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-29T18:00:00.000Z",
+      "summary": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW applied to every contact, with no way to skip it or let agents enter it only when needed. Administrators can now also let agents manually request ACW with a configurable timeout when follow-up work is needed. For example, an agent handling routine, high-volume calls can move straight to the next contact, while an agent handling complex contacts can request ACW to finish their notes first. Administrators apply these settings per channel to tailor after contact work configuration based on agent's role.\n \nThe ability to disable after contact work or let agents request it on demand is available in all AWS commercial and AWS GovCloud (US-West)  regions  where Amazon Connect Customer is offered. To learn more, see  Configure agent settings  in the Amazon Connect Customer Administrator Guide. To learn more about Amazon Connect Customer, visit the  Amazon Connect Customer website ."
+    },
+    {
+      "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-29T17:00:13.000Z",
+      "summary": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, or to change an encrypted database from one KMS key to another.\n \nPreviously, changing the encryption configuration of a production database meant taking a snapshot and restoring it with a different KMS key, which required extended downtime and manual coordination. Now you can create a Blue/Green deployment with your target KMS key, let the green environment stay in sync with the blue environment through replication, and switch over with minimal downtime.\n \nThis feature is available for Amazon Aurora MySQL-Compatible Edition, Amazon Aurora PostgreSQL-Compatible Edition, Amazon RDS for MySQL, Amazon RDS for PostgreSQL, and Amazon RDS for MariaDB in all AWS Regions. To get started, use the AWS Management Console, AWS CLI, or AWS SDKs. Learn more about Amazon RDS Blue/Green Deployments and the supported engine versions in the Amazon RDS User Guide."
+    },
     {
       "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
@@ -189,27 +210,6 @@
       "source": "AWS What's New",
       "pubDate": "2026-12-22T08:30:00.000Z",
       "summary": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for SQL Server 2019 CU32+GDR KB5132745 (RDS version 15.00.4510.2.v1) and SQL Server 2022 CU27+GDR KB5129300 (RDS version 16.00.4315.2.v1). \n \nFor additional information on the improvements and fixes included in these updates, see Microsoft documentation for KB5132745 and KB5129300. You can upgrade your Amazon RDS Custom for SQL Server instances to apply these recommended updates using Amazon RDS Management Console, or by using the AWS SDK or CLI. To learn more about upgrading your database instances, see Amazon RDS Custom User Guide."
-    },
-    {
-      "title": "Amazon SES now supports hybrid post-quantum TLS key exchange",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-22T08:00:00.000Z",
-      "summary": "Amazon Simple Email Service (SES) now supports hybrid post-quantum key exchange using ML-KEM for TLS 1.3 connections to SES endpoints. This helps protect your email and API traffic against \"harvest now, decrypt later\" attacks, where encrypted traffic is recorded today and decrypted later, once sufficiently capable quantum computers become available.\n \nSES now negotiates hybrid post-quantum key exchange on its SES API endpoints, its SMTP interface for sending email, its email receiving endpoints, its feedback endpoints and Mail Manager ingress endpoints. Clients that support ML-KEM and have it enabled use it automatically, with no code or Amazon SES configuration changes required. Clients that don't offer ML-KEM keep connecting with classical key exchange.\n \nTo use post-quantum key exchange, use an AWS SDK or SMTP client whose TLS library offers ML-KEM over TLS 1.3. Recent AWS SDKs and OpenSSL 3.5 and later do this by default.\n \nPost-quantum key exchange is available in all AWS commercial Regions and AWS GovCloud (US) Regions where SES is offered, including FIPS endpoints. To learn more, see the AWS Post-Quantum Cryptography readiness page."
-    },
-    {
-      "title": "AWS Organizations now protects primary email with multi-party approval",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-22T08:00:00.000Z",
-      "summary": "AWS Organizations now supports Multi-party approval for changes to the primary email address of your organizations’s management account. Until now, only the root user could change this email address, so whoever held the root user credentials could change it alone. With this launch, customers can initiate the change of the primary email address from the root user or IAM role with the appropriate permissions, configure an approval team of AWS IAM Identity Center users, and require multiple approvals before the primary email address is updated.\n \nBy enabling multi-party approval for primary email protection, the requester initiating the change will verify the email and the Multi-party approval will automatically start an approval session, notifying the approval team. If the approval team approves the request, the change takes effect automatically; if the team doesn't approve within 24 hours, the primary email address stays the same. This native AWS solution provides audit trails of all approval requests and actions, reducing reliance on external security tools while following AWS best practices of least privilege.\n \nThis feature is available in all AWS commercial regions at no additional cost. \n \nTo learn more, visit the AWS Multi-party approval documentation."
-    },
-    {
-      "title": "Amazon VPC now supports custom rule limits for individual security groups",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-21T23:31:00.000Z",
-      "summary": "Amazon Virtual Private Cloud (Amazon VPC) now lets you configure the maximum number of inbound or outbound rules for each security group. This way, you can set up different rule limits on different security groups.\n \nA security group acts as a virtual firewall for your EC2 instances and other AWS resources inside your VPC to control incoming and outgoing traffic. Inbound rules control the incoming traffic to a resource, and outbound rules control the outgoing traffic from the resource. Until this launch, customers had to set up security group rule limit at the account level. The account level limit applied to every security group and counted against the quota for security group rules per network interface. Customers who needed a larger rule count for any of the security groups would set higher rule limit at account level. This meant fewer number of security groups per network interface. With this launch, you can size each security group for the rules it needs and attach up to 16 security groups to each network interface. You can set the limit when you create a security group or change it later using the AWS CLI or AWS SDKs."
     }
   ]
 }
