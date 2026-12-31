@@ -1,6 +1,27 @@
 {
-  "lastUpdated": "2026-12-30T04:19:08.004Z",
+  "lastUpdated": "2026-12-31T04:30:03.868Z",
   "items": [
+    {
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
+      "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/",
+      "source": "AWS Architecture Blog",
+      "pubDate": "2026-12-30T18:16:58.000Z",
+      "summary": "In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization, and shift left by reviewing infrastructure as code before it ships."
+    },
+    {
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 2",
+      "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/",
+      "source": "AWS Architecture Blog",
+      "pubDate": "2026-12-30T18:16:43.000Z",
+      "summary": "Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations for your own environment."
+    },
+    {
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 1",
+      "link": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/",
+      "source": "AWS Architecture Blog",
+      "pubDate": "2026-12-30T18:16:26.000Z",
+      "summary": "Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series, learn how to design and onboard optimization profiles so your recommendations stay relevant from day one."
+    },
     {
       "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
@@ -14,6 +35,13 @@
       "source": "AWS What's New",
       "pubDate": "2026-12-29T18:00:00.000Z",
       "summary": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW applied to every contact, with no way to skip it or let agents enter it only when needed. Administrators can now also let agents manually request ACW with a configurable timeout when follow-up work is needed. For example, an agent handling routine, high-volume calls can move straight to the next contact, while an agent handling complex contacts can request ACW to finish their notes first. Administrators apply these settings per channel to tailor after contact work configuration based on agent's role.\n \nThe ability to disable after contact work or let agents request it on demand is available in all AWS commercial and AWS GovCloud (US-West)  regions  where Amazon Connect Customer is offered. To learn more, see  Configure agent settings  in the Amazon Connect Customer Administrator Guide. To learn more about Amazon Connect Customer, visit the  Amazon Connect Customer website ."
+    },
+    {
+      "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
+      "source": "AWS What's New",
+      "pubDate": "2026-12-29T17:10:00.000Z",
+      "summary": "Amazon WorkSpaces Personal now supports AWS Identity and Access Management (IAM) roles, so a WorkSpace, or every WorkSpace in a directory, can access AWS services without long-term access keys stored on the desktop. Previously, reaching services such as Amazon S3 or Amazon CloudWatch meant creating IAM users and distributing access keys to each desktop. With IAM roles, applications, scripts, and the AWS Command Line Interface (CLI) and software development kits (SDKs) use temporary credentials from the role automatically, with no profile or additional configuration.\n \nRoles can be set at the directory level, where every WorkSpace in the directory inherits the role by default, or on an individual WorkSpace, where the role overrides the directory role. Administrators can give a whole fleet the same permissions, or give specific desktops different ones. Roles can be created in the WorkSpaces console, where the trust policy is configured automatically, or an existing role can be attached. Credentials are valid for up to one hour and refresh automatically.Roles can be set at the directory level, where every WorkSpace in the directory inherits the role by default, or on an individual WorkSpace, where the role overrides the directory role. Administrators can give a whole fleet the same permissions, or give specific desktops different ones. Roles can be created in the WorkSpaces console, where the trust policy is configured automatically, or an existing role can be attached. Credentials are valid for up to one hour and refresh automatically.\n \nIAM role support is available in all commercial AWS Regions where Amazon WorkSpaces is offered. There is no additional charge for using IAM roles with WorkSpaces. For setup steps, see the Manage IAM roles for WorkSpaces Personal guide in the Amazon WorkSpaces Administrator Guide, and for pricing, see the Amazon WorkSpaces pricing page."
     },
     {
       "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
@@ -182,34 +210,6 @@
       "source": "AWS What's New",
       "pubDate": "2026-12-22T15:47:00.000Z",
       "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Asia Pacific (Osaka) and Israel (Tel Aviv) AWS Regions. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over Graviton3-based instances. They have up to 40% higher performance for I/O intensive database workloads, and up to 20% faster query results for I/O intensive real-time data analytics than comparable AWS Graviton3-based instances. These instances are built on the AWS Nitro System and are a great fit for applications that need access to high-speed, low latency local storage.\n \nEach instance is available in 12 different sizes. They provide up to 50 Gbps of network bandwidth and up to 40 Gbps of bandwidth to the Amazon Elastic Block Store (Amazon EBS). Additionally, customers can now adjust the network and Amazon EBS bandwidth on these instances by 25% using EC2 instance bandwidth weighting configuration, providing greater flexibility with the allocation of bandwidth resources to better optimize workloads. These instances offer Elastic Fabric Adapter (EFA) networking on 24xlarge, 48xlarge, metal-24xl, and metal-48xl sizes.\n \nTo learn more, see Amazon M8gd Instances. To explore how to migrate your workloads to Graviton-based instances, see AWS Graviton Fast Start program and Porting Advisor for Graviton. To get started, see the AWS Management Console."
-    },
-    {
-      "title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-22T15:40:00.000Z",
-      "summary": "Amazon Elastic Compute Cloud (Amazon EC2) M9gd instances, powered by AWS Graviton5 processors, are now available in Europe (Stockholm) region. AWS Graviton5 processors are the fifth generation of custom-designed AWS processors, delivering the best price performance for general purpose workloads running on Amazon EC2.\n \nM9gd instances offer local NVMe-based SSD block-level storage for customers that require high-speed, low-latency local storage, such as media processing, batch and log processing, and applications that need access to temporary storage including caches and scratch files.\n \nM9gd instances deliver up to 25% better compute performance compared to AWS Graviton4-based M8gd instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation AWS Nitro System and are the first to feature the Nitro Isolation Engine, harnessing formal verification to provide mathematical assurance that customer workloads are isolated from each other and AWS operators, pioneering a new standard for mathematically proven cloud security.\n \nM9gd instances are available for purchase via Savings Plans, On-Demand, Spot instances, Dedicated instances, or Dedicated hosts.\n \nLevel up your compute with AWS Graviton and get started today."
-    },
-    {
-      "title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-22T15:37:00.000Z",
-      "summary": "Amazon EC2 C8id instances with up to 22.8 TB of local NVMe-based SSD block-level storage are now available in Europe (Ireland) and Europe (London). C8id instances offer 3 times more vCPUs, memory, and local storage compared to previous sixth-generation instances. These instances deliver up to 43% higher compute performance compared to previous sixth-generation C6id instances. They also deliver up to 46% higher performance for I/O intensive database workloads, and up to 30% faster query results for I/O intensive real-time data analytics compared to previous sixth-generation instances. C8id instances are ideal for compute-intensive workloads, including those that need access to high-speed, low-latency local storage like video encoding, image manipulation, and other forms of media processing. These instances offer Elastic Fabric Adapter (EFA) networking on 24xlarge, 48xlarge, metal-24xl, and metal-48xl sizes.\n \nPurchase these instances via Savings Plans, On-Demand instances, and Spot instances. For more information, visit the Amazon EC2 C8id page."
-    },
-    {
-      "title": "Amazon EC2 C8gd instances now available in Europe (Paris) Region",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-22T15:34:00.000Z",
-      "summary": "Amazon Elastic Compute Cloud (Amazon EC2) C8gd instances with up to 11.4 TB of local NVMe-based SSD block-level storage are now available in Europe (Paris) Region. These instances are powered by AWS Graviton4 processors, delivering up to 30% better performance over Graviton3-based instances. They have up to 40% higher performance for I/O intensive database workloads, and up to 20% faster query results for I/O intensive real-time data analytics than comparable AWS Graviton3-based instances. These instances are built on the AWS Nitro System and are a great fit for applications that need access to high-speed, low latency local storage.\n \nEach instance is available in 12 different sizes. They provide up to 50 Gbps of network bandwidth and up to 40 Gbps of bandwidth to the Amazon Elastic Block Store (Amazon EBS). Additionally, customers can now adjust the network and Amazon EBS bandwidth on these instances by 25% using EC2 instance bandwidth weighting configuration, providing greater flexibility with the allocation of bandwidth resources to better optimize workloads. These instances offer Elastic Fabric Adapter (EFA) networking on 24xlarge, 48xlarge, metal-24xl, and metal-48xl sizes.\n \nTo learn more, see Amazon C8gd instances. To get started, see the AWS Management Console."
-    },
-    {
-      "title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-      "source": "AWS What's New",
-      "pubDate": "2026-12-22T08:30:00.000Z",
-      "summary": "Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for SQL Server 2019 CU32+GDR KB5132745 (RDS version 15.00.4510.2.v1) and SQL Server 2022 CU27+GDR KB5129300 (RDS version 16.00.4315.2.v1). \n \nFor additional information on the improvements and fixes included in these updates, see Microsoft documentation for KB5132745 and KB5129300. You can upgrade your Amazon RDS Custom for SQL Server instances to apply these recommended updates using Amazon RDS Management Console, or by using the AWS SDK or CLI. To learn more about upgrading your database instances, see Amazon RDS Custom User Guide."
     }
   ]
 }
